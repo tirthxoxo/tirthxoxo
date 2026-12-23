@@ -2,7 +2,7 @@
 <h3 align="center">Computer Engineering Student | Full-Stack • Web • Android • Software Developer</h3>
 
 <p align="center">
-  🎓 Shree Swaminarayan Institute of Technology<br/>
+  🎓 B.E. Computer Engineering, Shree Swaminarayan Institute of Technology · Diploma in Computer Engineering<br/>
   💻 Building real projects, learning every day, and turning ideas into software.
 </p>
 
