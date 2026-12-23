@@ -2,7 +2,7 @@
 <h3 align="center">Computer Engineering Student | Full-Stack • Web • Android • Software Developer</h3>
 
 <p align="center">
-  🎓 Shree Swaminarayan Institute of Technology<br/>
+  🎓 B.E. Computer Engineering, Shree Swaminarayan Institute of Technology · Diploma in Computer Engineering, R.C. Technical Institute<br/>
   💻 Building real projects, learning every day, and turning ideas into software.
 </p>
 
@@ -65,9 +65,13 @@
 
 `Data Structures & Algorithms` • `OOP` • `DBMS` • `Operating Systems` • `Computer Networks` • `Software Engineering` • `Compiler Design` • `Theory of Computation`
 
-### ⭐ Featured Project
+### ⭐ Featured Projects
 
-- 🦇 **[Batcave Portfolio](https://github.com/tirthxoxo/BatcavePortfolio)** — Batman-inspired personal portfolio built with React 19 + Vite
+- 🌐 **[Professional Portfolio](https://tirthxoxo.github.io)** — live portfolio + [project demos](https://tirthxoxo.github.io/demos/)
+- 💰 **[Expense Tracker](https://github.com/tirthxoxo/expense-tracker-fullstack)** — Node.js, Express, JWT auth
+- 📱 **[Android Notes App](https://github.com/tirthxoxo/android-notes-app)** — Kotlin, Jetpack Compose
+- 🧩 **[DSA Solutions](https://github.com/tirthxoxo/dsa-solutions)** — Java, 11 problems by topic
+- 🦇 **[Batcave Portfolio](https://github.com/tirthxoxo/BatcavePortfolio)** — Batman-inspired portfolio, React 19 + Vite
 
 ### 📊 GitHub Stats
 
