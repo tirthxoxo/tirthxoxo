@@ -6,6 +6,11 @@
   💻 Building real projects, learning every day, and turning ideas into software.
 </p>
 
+<p align="center">
+  <a href="https://tirthxoxo.github.io/"><img src="https://tirthxoxo.github.io/screenshots/portfolio.svg" alt="Tirth Darji professional portfolio — real screenshot" width="900"/></a>
+</p>
+<p align="center"><b>🚀 Live portfolio:</b> <a href="https://tirthxoxo.github.io/">tirthxoxo.github.io</a> · <a href="https://tirthxoxo.github.io/orbit/">Orbit AI</a> · <a href="https://tirthxoxo.github.io/bhootu/">Bhootu Pet</a> · <a href="https://tirthxoxo.github.io/api/">API Explorer</a></p>
+
 ---
 
 ### 🚀 About Me
@@ -68,6 +73,9 @@
 ### ⭐ Featured Projects
 
 - 🌐 **[Professional Portfolio](https://tirthxoxo.github.io)** — live portfolio + [project demos](https://tirthxoxo.github.io/demos/)
+- 🪐 **[Orbit AI](https://github.com/tirthxoxo/orbit-ai)** — multi-task AI agent, 11 tools, [live](https://tirthxoxo.github.io/orbit/)
+- 👻 **[Bhootu Pet](https://github.com/tirthxoxo/bhootu-pet)** — autonomous ghost desktop pet, [live](https://tirthxoxo.github.io/bhootu/)
+- 🔌 **[API Explorer](https://github.com/tirthxoxo/api-explorer)** — live weather + GitHub APIs, [live](https://tirthxoxo.github.io/api/)
 - 💰 **[Expense Tracker](https://github.com/tirthxoxo/expense-tracker-fullstack)** — Node.js, Express, JWT auth
 - 📱 **[Android Notes App](https://github.com/tirthxoxo/android-notes-app)** — Kotlin, Jetpack Compose
 - 🧩 **[DSA Solutions](https://github.com/tirthxoxo/dsa-solutions)** — Java, 11 problems by topic
